@@ -10,6 +10,8 @@ Ik begon eerst met het analyseren van de opdracht. Mijn opdracht was het bouwen 
 
 Daarna ging ik mijn opdracht ontwerpen. Dit deed ik doormiddel van een schets maken. In mijn schets probeerde ik belangrijke details te laten zien zodat je bijvoorbeeld kan zien uit welke elementen of functies het bestaat. Ik probeerde zoveel mogelijk schets te maken (8 in totaal) om uiteindelijk uit te kiezen welk ontwerp het beste bij mij past.
 
+2 css selectors van mijn project is bijvoorbeeld .profile en .flip-card. In de html class profile komt de h2 en img in voor en in de css file bijvoorbeeld de height en with. flip-card zorgt ervoor dat de visitekaartje flip doormiddel van javascript en het wordt aangeroepen in javascript om de visitekaartje position absolute te maken en de -o-transition all 1s ease-in-out.
+
 ![Schets](https://user-images.githubusercontent.com/112856021/189332063-71358333-acdd-43d3-84c0-77d683d897b5.jpg)
 
 Na het ontwerpen van de visitekaartje ben ik begonnen met het bouwen. Het bestond vooral uit html en css maar ook een klein beetje javascript. Ik heb in het project 2 <li>, een foto een veel divs gebruikt. Ik heb op internet opgezocht hoe je de visitekaart kan flippen en dat toegevoegd aan mijn project. 
